@@ -4,7 +4,7 @@ This prototype is used to demonstrate more complex journeys for user testing and
 
 **For demonstrative purposes only, don't use any of this code for production services**
 
-For an overview of the challenge journey click below
+An overview of the challenge journey is available below
 
 [fulljourney-1.png](images/fulljourney-1.png)
 
