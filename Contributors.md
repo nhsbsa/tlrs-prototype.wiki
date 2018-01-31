@@ -1,4 +1,6 @@
-The main contributors to this prototype are:
+There are a number of contributors to this prototype. 
+
+They can be contacted by clicking below:
 
 [Timothy Gorringe (Current interaction designer)](mailto:t.gorringe@nhs.net)
 
