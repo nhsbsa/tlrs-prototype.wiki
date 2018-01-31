@@ -1,3 +1,5 @@
 Welcome to the tlrs-prototype wiki!
 
-[[images/full%journey-1.png]]
+[Full journey PDF](images/fulljourney-1.png)
+
+![Full journey PDF](images/fulljourney-1)
